@@ -3,19 +3,19 @@
   "upstream": {
     "baseUrl": "https://www.autohotkey.com/docs/v2/",
     "product": "AutoHotkey v2",
-    "version": "2.0.32",
+    "version": "2.0.33",
     "tocSha256": "c67a415c16e8097f72a2f6759cc0e090656e186823d24d15ecfc52e565f16c2a",
-    "fetchedAt": "2026-11-21T11:03:46.848Z"
+    "fetchedAt": "2026-11-30T13:42:53.907Z"
   },
   "counts": {
-    "pages": 410,
+    "pages": 411,
     "assets": 53,
     "tocPages": 393
   },
   "files": {
     "index.md": {
       "source": "index.htm",
-      "sha256": "d0810b92e85d8b9524903c189e4583665031b378b3bff66a9e2ac9fd01db61c8"
+      "sha256": "b11afd670723bea9158950ef8236f023b66dfb829ec75e99d402484b3181ff4c"
     },
     "Program.md": {
       "source": "Program.htm",
@@ -83,7 +83,7 @@
     },
     "FAQ.md": {
       "source": "FAQ.htm",
-      "sha256": "65f9aa164887d2c6b305cb82a51ae07c649f8858d51cdc5451df12ad74f50a37"
+      "sha256": "e3a4d68b93196f42c0b4490c659369c699d33e3a8a8f0f85e344b270cab8142a"
     },
     "howto/Install.md": {
       "source": "howto/Install.htm",
@@ -115,7 +115,7 @@
     },
     "ChangeLog.md": {
       "source": "ChangeLog.htm",
-      "sha256": "21a3c475944d37cfeb5a79985d54738b68d6592eea3f81b754b1224866d83cbb"
+      "sha256": "0912c1c516507c768db839da3103636cc0d3ac8d0f91e5035ff54c8fd8aafa21"
     },
     "v2-changes.md": {
       "source": "v2-changes.htm",
@@ -979,7 +979,7 @@
     },
     "lib/RegExMatch.md": {
       "source": "lib/RegExMatch.htm",
-      "sha256": "561dd9e24ee0b841f031a2336a558c41ce25ce93a9d10aadfe1ce6857e6970d4"
+      "sha256": "bf50f896bf8daa126d1616281a632a927dfabf43165546050c70a2e07be63b35"
     },
     "lib/Any.md": {
       "source": "lib/Any.htm",
@@ -1624,6 +1624,10 @@
     "misc/RegExCallout.md": {
       "source": "misc/RegExCallout.htm",
       "sha256": "f531b515d90f477a57a97bc9fc6f832d2f231aded475e773c61a5578829eb2e7"
+    },
+    "misc/FalsePositives.md": {
+      "source": "misc/FalsePositives.htm",
+      "sha256": "5fc5fedfa7901d188e6097e4ccd90427ce07e1729e2a02c1a89d45a5c0a9cb07"
     },
     "misc/Winamp.md": {
       "source": "misc/Winamp.htm",

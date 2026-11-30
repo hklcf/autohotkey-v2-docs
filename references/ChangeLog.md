@@ -4,6 +4,27 @@
 
 For full technical details of changes, refer to [GitHub](https://github.com/AutoHotkey/AutoHotkey).
 
+<a id="v2.0.33"></a>
+## 2.0.33 - November 28, 2026
+
+Several changes have been made in an effort to reduce [malware false positives](misc/FalsePositives.md).
+
+AutoHotkey executable files depend on a number of C runtime functions which were originally statically linked into each file to avoid the need to install an additional Visual C++ runtime. AutoHotkey now links to the Universal CRT instead, which is pre-installed and updated as a system component on Windows 10 and later. For Windows 7, 8 and 8.1 systems, refer to [C Runtime Library](misc/FalsePositives.md#crt).
+
+> **Note:** Windows 7, 8 and 8.1 systems require specific updates or an additional installation.
+
+The getaddrinfo function is now linked statically rather than dynamically (an obsolete SDK header had been used for pre-XP compatibility).
+
+[A_IsAdmin](Variables.md#IsAdmin) now checks token elevation directly instead of opening the service control manager (a roundabout approach compatible with OS versions which are no longer supported).
+
+The base AutoHotkey executable file used to compile AutoHotkey_setup.exe has several features stripped out to reduce [risk indicators](misc/FalsePositives.md#MITRE) which might contribute to false positives, such as functions associated with keylogging, screen capture, network access, clipboard access, debugger evasion or access token manipulation.
+
+**Other changes:**
+
+Fixed `#Include *resource` to not query the file system.
+
+Fixed characters with ordinal values between 0xFC00 and 0xFFFF incorrectly being treated as invalid when used at the start or end of a RegEx pattern or haystack [broken by v2.0.32].
+
 <a id="v2.0.32"></a>
 ## 2.0.32 - November 21, 2026
 

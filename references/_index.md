@@ -1,6 +1,6 @@
 # AutoHotkey v2 Documentation — Index
 
-Offline Markdown mirror of the official English documentation: **AutoHotkey 2.0.32** · 410 pages · snapshot 2026-11-21.
+Offline Markdown mirror of the official English documentation: **AutoHotkey 2.0.33** · 411 pages · snapshot 2026-11-30.
 
 Upstream: <https://www.autohotkey.com/docs/v2/>
 
@@ -475,6 +475,7 @@ These pages are linked from the documentation but not listed in its table of con
 - [CLSID List (Windows Class Identifiers)](misc/CLSID-List.md)
 - [Color names and RGB values](misc/Colors.md)
 - [Escape Sequences](misc/EscapeChar.md)
+- [Malware False Positives](misc/FalsePositives.md)
 - [Language Codes](misc/Languages.md)
 - [Creating a Keyboard Macro or Mouse Macro](misc/Macros.md)
 - [Overriding or Disabling External Hotkeys](misc/Override.md)

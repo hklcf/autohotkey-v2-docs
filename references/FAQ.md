@@ -219,9 +219,11 @@ ProcessSetPriority "High"
 <a id="Virus"></a>
 ### My antivirus program flagged AutoHotkey or a compiled script as malware. Is it really a virus?
 
-Although it is certainly possible that the file has been infected, most often these alerts are *false positives*, meaning that the antivirus program is mistaken. One common suggestion is to upload the file to an online service such as [virustotal](https://www.virustotal.com/) or [Jotti](https://virusscan.jotti.org/) and see what other antivirus programs have to say. If in doubt, you could send the file to the vendor of your antivirus software for confirmation. This might also help us and other AutoHotkey users, as the vendor may confirm it is a false positive and fix their product to play nice with AutoHotkey.
+Although it is certainly possible that the file has been infected, most often these alerts are *false positives*, meaning that the antivirus program is mistaken. One common suggestion is to upload the file to an online service such as [virustotal](https://www.virustotal.com/) or [Jotti](https://virusscan.jotti.org/) and see what other antivirus programs have to say. If in doubt, you could send the file to the vendor of your antivirus software for confirmation ([Report False-Positives](https://www.autohotkey.com/boards/viewtopic.php?f=17&t=62266)). This might also help us and other AutoHotkey users, as the vendor may confirm it is a false positive and fix their product to play nice with AutoHotkey.
 
-False positives might be more common for compiled scripts which have been compressed, such as with UPX (default for AutoHotkey 1.0 but not 1.1) or MPRESS (optional for AutoHotkey 1.1). As the default AutoHotkey installation does not include a compressor, compiled scripts are not compressed by default.
+False positives are more common for new files. Detection based on a database of signatures only works if the signature of the file is already in the database. Security products use a number of other strategies to catch new or unknown threats, such as rule-based heuristics and machine learning. Each new release or compiled script may have its own unique signature, making it less likely to match a signature already verified as safe, and more likely that it will be subjected to guesswork.
+
+Heuristics are likely designed to detect signs of techniques used by malware, for use calculating the probability that a file is malware. AutoHotkey might trigger this type of detection because of the nature and breadth of functionality included within each executable file, for potential use by scripts. For a detailed listing of indicators suspected to contribute to false positives, refer to [Malware False Positives](misc/FalsePositives.md).
 
 ## Common Tasks
 

@@ -85,7 +85,7 @@ All of the above allow *N* to be any of the following:
 - The number of a subpattern, even one that also has a name.
 - The name of a subpattern.
 
-**Match.N:** Shorthand for **Match["N"]**, where *N* is any unquoted name or number which does not conflict with a defined property (listed above). For example, `match.1` or `match.Year`.
+**Match.N:** Shorthand for **Match["N"]**, where *N* is any unquoted name or number which does not conflict with a defined property (such as any of those listed above). For example, `match.1` or `match.Year`. This is implemented dynamically via [\__Get](../Objects.md#Meta_Functions); i.e. `match.0` returns the captured value but does not actually exist as a property.
 
 The object also supports enumeration; that is, the [for-loop](For.md) is supported. Alternatively, use `Loop Match.Count`.
 
