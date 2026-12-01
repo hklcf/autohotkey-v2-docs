@@ -162,7 +162,7 @@ Adversaries may employ various means to detect and avoid debuggers.
 
 Two separate functions raise this:
 
-- OutputDebugString, which is not called directly by release builds of AutoHotkey except when the script calls OutputDebug.
+- OutputDebugString, which is not called directly by release builds of AutoHotkey except when the script calls [OutputDebug](../lib/OutputDebug.md).
 - IsDebuggerPresent, which is called by the C runtime when specific unhandled errors occur. Official builds of AutoHotkey statically link the C runtime and therefore contain this code.
 
 <a id="Other_Indicators"></a>
