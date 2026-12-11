@@ -4,6 +4,15 @@
 
 For full technical details of changes, refer to [GitHub](https://github.com/AutoHotkey/AutoHotkey).
 
+<a id="v2.0.34"></a>
+## 2.0.34 - December 11, 2026
+
+There are no functional changes to the main AutoHotkey binaries in this release.
+
+Fixed setup.exe failing on systems where ZIP folder support is disabled (since v2.0.33).
+
+Fixed UX\install-ahk2exe.ahk and UX\install-version.ahk to fall back to Expand-Archive (PowerShell 5.0+) on systems where ZIP folder support is disabled. This is expected to work by default on Windows 10 and later. Earlier OS versions are not fully supported and may require specific updates.
+
 <a id="v2.0.33"></a>
 ## 2.0.33 - November 28, 2026
 

@@ -1,6 +1,6 @@
 ![AutoHotkey](static/ahk_logo.svg)
 
-# Version [2.0.33](ChangeLog.md)
+# Version [2.0.34](ChangeLog.md)
 
 [https://www.autohotkey.com](https://www.autohotkey.com)
 

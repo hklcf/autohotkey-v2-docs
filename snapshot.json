@@ -3,9 +3,9 @@
   "upstream": {
     "baseUrl": "https://www.autohotkey.com/docs/v2/",
     "product": "AutoHotkey v2",
-    "version": "2.0.33",
+    "version": "2.0.34",
     "tocSha256": "c67a415c16e8097f72a2f6759cc0e090656e186823d24d15ecfc52e565f16c2a",
-    "fetchedAt": "2026-12-01T21:07:33.202Z"
+    "fetchedAt": "2026-12-11T19:36:33.959Z"
   },
   "counts": {
     "pages": 411,
@@ -15,7 +15,7 @@
   "files": {
     "index.md": {
       "source": "index.htm",
-      "sha256": "b11afd670723bea9158950ef8236f023b66dfb829ec75e99d402484b3181ff4c"
+      "sha256": "a8ef861b9b1c164d267105ca8ec4491de0da6c5b8f5994ffdeb110df0086f278"
     },
     "Program.md": {
       "source": "Program.htm",
@@ -115,7 +115,7 @@
     },
     "ChangeLog.md": {
       "source": "ChangeLog.htm",
-      "sha256": "0912c1c516507c768db839da3103636cc0d3ac8d0f91e5035ff54c8fd8aafa21"
+      "sha256": "6635603b4c6b42dfecf39b62b67d94b603d0834c926fb79ecd0545330cf2d896"
     },
     "v2-changes.md": {
       "source": "v2-changes.htm",
