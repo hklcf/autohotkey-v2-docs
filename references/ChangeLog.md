@@ -4,6 +4,17 @@
 
 For full technical details of changes, refer to [GitHub](https://github.com/AutoHotkey/AutoHotkey).
 
+<a id="v2.0.35"></a>
+## 2.0.35 - December 19, 2026
+
+Fixed FileExist returning blank when file is locked.
+
+Fixed FileGetTime and FileGetSize to reject paths with wildcards.
+
+Fixed FileGetAttrib failing when file is locked.
+
+Fixed `Mod(-0x8000000000000000, -1)` raising a Critical Error on x64.
+
 <a id="v2.0.34"></a>
 ## 2.0.34 - December 11, 2026
 

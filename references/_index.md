@@ -1,6 +1,6 @@
 # AutoHotkey v2 Documentation — Index
 
-Offline Markdown mirror of the official English documentation: **AutoHotkey 2.0.34** · 411 pages · snapshot 2026-12-11.
+Offline Markdown mirror of the official English documentation: **AutoHotkey 2.0.35** · 411 pages · snapshot 2026-12-19.
 
 Upstream: <https://www.autohotkey.com/docs/v2/>
 
